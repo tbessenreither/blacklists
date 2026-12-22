@@ -21,6 +21,16 @@ www.youtube.com##ytd-shelf-renderer:has-text("Aus ähnlichen Suchanfragen")
 www.youtube.com##ytd-horizontal-card-list-renderer:has-text("Aus ähnlichen Suchanfragen")
 www.youtube.com##ytd-compact-video-renderer:has-text('MrBeast')
 
+! 22.12.2026 https://www.youtube.com
+www.youtube.com##ytd-guide-entry-renderer:has(*:has-text("Shorts"))
+www.youtube.com##ytd-guide-entry-renderer:has(*:has-text("YouTube Premium"))
+www.youtube.com##ytd-guide-entry-renderer:has(*:has-text("YouTube Music"))
+www.youtube.com##ytd-guide-entry-renderer:has(*:has-text("YouTube Kids"))
+www.youtube.com##ytd-guide-entry-renderer:has(*:has-text("YouTube Labs"))
+www.youtube.com##ytd-guide-entry-renderer:has(*:has-text("Filme & Serien"))
+www.youtube.com##ytd-guide-entry-renderer:has(*:has-text("Music"))
+www.youtube.com##ytd-guide-collapsible-section-entry-renderer:has(*:has-text("Mehr"))
+
 
 ! 2022-06-23 https://www.heise.de
 www.heise.de##li>article:has(svg.a-article-meta__heiseplus-logo)
