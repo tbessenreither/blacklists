@@ -6,21 +6,6 @@ de.wikipedia.org###wmde-banner-app
 w2g.tv##.w2g-cas-ad
 
 
-! 2023-10-12 https://www.youtube.com Adblockblocker
-www.youtube.com##tp-yt-iron-overlay-backdrop.opened
-www.youtube.com##ytd-popup-container:has(ytd-enforcement-message-view-model):has-text("Werbeblocker")
-
-
-! 2022-06-19 https://www.youtube.com
-www.youtube.com##.ytd-mini-guide-entry-renderer:has-text('Shorts')
-www.youtube.com##ytd-rich-item-renderer:has-text(Anzeige)
-www.youtube.com##ytd-guide-entry-renderer:has([href="/feed/explore"])
-www.youtube.com##ytd-shelf-renderer:has-text("Ähnliche Suchanfragen")
-www.youtube.com##ytd-horizontal-card-list-renderer:has-text("Ähnliche Suchanfragen")
-www.youtube.com##ytd-shelf-renderer:has-text("Aus ähnlichen Suchanfragen")
-www.youtube.com##ytd-horizontal-card-list-renderer:has-text("Aus ähnlichen Suchanfragen")
-www.youtube.com##ytd-compact-video-renderer:has-text('MrBeast')
-
 ! 22.12.2026 https://www.youtube.com
 www.youtube.com##ytd-guide-entry-renderer:has(*:has-text("Shorts"))
 www.youtube.com##ytd-guide-entry-renderer:has(*:has-text("YouTube Premium"))
