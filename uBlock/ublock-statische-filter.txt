@@ -14,6 +14,8 @@ www.youtube.com##ytd-guide-entry-renderer:has(*:has-text("YouTube Kids"))
 www.youtube.com##ytd-guide-entry-renderer:has(*:has-text("YouTube Labs"))
 www.youtube.com##ytd-guide-entry-renderer:has(*:has-text("Filme & Serien"))
 www.youtube.com##ytd-guide-entry-renderer:has(*:has-text("Music"))
+www.youtube.com##ytd-rich-section-renderer:has(#title:has-text("Shorts"))
+www.youtube.com###items>ytd-guide-collapsible-section-entry-renderer:has(*:has-text("Mehr")):not(*:has-text("Mehr anzeigen"))
 
 
 ! 2022-06-23 https://www.heise.de
